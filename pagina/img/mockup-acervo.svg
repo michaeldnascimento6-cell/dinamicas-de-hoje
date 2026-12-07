@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+<title id="title">Dinâmicas de Hoje em caixa, notebook, tablet e celular</title>
+<desc id="desc">Mockup ilustrativo do acervo real de 500 roteiros de dinâmicas: 20 formatos em 25 temas.</desc>
+<defs>
+ <linearGradient id="navy" x2="1" y2="1"><stop stop-color="#071b3e"/><stop offset=".55" stop-color="#123779"/><stop offset="1" stop-color="#05152e"/></linearGradient>
+ <linearGradient id="screen" x2="0" y2="1"><stop stop-color="#f6f8ff"/><stop offset="1" stop-color="#e8eef8"/></linearGradient>
+ <linearGradient id="blue" x2="0" y2="1"><stop stop-color="#2567ff"/><stop offset="1" stop-color="#0b3bb7"/></linearGradient>
+ <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="0" dy="18" stdDeviation="19" flood-color="#0d1b37" flood-opacity=".25"/></filter>
+ <filter id="smallshadow" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="0" dy="9" stdDeviation="9" flood-color="#0d1b37" flood-opacity=".25"/></filter>
+</defs>
+<ellipse cx="610" cy="729" rx="480" ry="48" fill="#dfe5ee" opacity=".65"/>
+<!-- laptop -->
+<g filter="url(#shadow)" transform="translate(705 260) rotate(3 235 210)">
+ <rect x="0" y="0" width="425" height="340" rx="18" fill="#222b39"/>
+ <rect x="13" y="13" width="399" height="313" rx="8" fill="url(#screen)"/>
+ <rect x="13" y="13" width="399" height="46" rx="8" fill="#102a59"/>
+ <text x="31" y="42" fill="white" font-family="Arial" font-size="17" font-weight="800">✳ DINÂMICAS DE HOJE</text>
+ <text x="30" y="91" fill="#102a59" font-family="Arial" font-size="23" font-weight="800">Encontre a dinâmica certa</text>
+ <rect x="30" y="112" width="162" height="30" rx="8" fill="white" stroke="#d6deeb"/>
+ <rect x="204" y="112" width="155" height="30" rx="8" fill="white" stroke="#d6deeb"/>
+ <text x="40" y="133" fill="#39475d" font-family="Arial" font-size="13">Até 10 min  ▾</text>
+ <text x="214" y="133" fill="#39475d" font-family="Arial" font-size="13">11–25 pessoas  ▾</text>
+ <g fill="white" stroke="#dce4f0">
+  <rect x="30" y="160" width="176" height="72" rx="9"/><rect x="218" y="160" width="176" height="72" rx="9"/>
+  <rect x="30" y="243" width="176" height="67" rx="9"/><rect x="218" y="243" width="176" height="67" rx="9"/>
+ </g>
+ <g fill="#1749b4" font-family="Arial" font-size="12" font-weight="800"><text x="42" y="182">QUEBRA-GELO</text><text x="230" y="182">REFLEXÃO</text><text x="42" y="265">COOPERAÇÃO</text><text x="230" y="265">BÍBLIA E CONVERSA</text></g>
+ <g fill="#10243e" font-family="Arial" font-size="17" font-weight="800"><text x="42" y="207">Nome e gesto</text><text x="230" y="207">O próximo passo</text><text x="42" y="290">Ordem sem falar</text><text x="230" y="290">Perguntas que abrem</text></g>
+ <path d="M-21 339H447L477 364Q481 371 466 374H-40Q-55 372-50 365Z" fill="#aeb8c6"/>
+ <path d="M-21 339H447L463 358H-37Z" fill="#d7dfe9"/>
+ <path d="M167 342H259L267 350H159Z" fill="#9eabbc"/>
+</g>
+<!-- print sheets -->
+<g filter="url(#smallshadow)" transform="translate(230 552) rotate(-11)">
+ <rect width="380" height="178" rx="5" fill="white"/><rect x="20" y="18" width="340" height="25" rx="4" fill="#1749b4"/>
+ <text x="35" y="36" fill="white" font-family="Arial" font-size="14" font-weight="800">NOME E GESTO · 8 MINUTOS</text>
+ <g fill="#20344c" font-family="Arial" font-size="14"><text x="28" y="76">1. Cada pessoa diz seu nome e faz um gesto.</text><text x="28" y="106">2. O grupo repete o nome e o gesto.</text><text x="28" y="136">3. Converse sobre ser lembrado.</text></g>
+</g>
+<!-- tablet -->
+<g filter="url(#shadow)" transform="translate(82 325) rotate(-9 139 199)">
+ <rect width="265" height="390" rx="21" fill="#0a1424"/>
+ <rect x="11" y="12" width="243" height="366" rx="12" fill="white"/>
+ <rect x="11" y="12" width="243" height="95" rx="12" fill="url(#navy)"/>
+ <text x="28" y="48" fill="#f6d44d" font-family="Arial" font-size="19" font-weight="900">DINÂMICAS</text>
+ <text x="28" y="74" fill="white" font-family="Arial" font-size="18" font-weight="800">DE HOJE</text>
+ <g font-family="Arial" font-size="16" font-weight="700" fill="#10243e">
+  <text x="54" y="147">Quebra-gelo</text><text x="54" y="193">Cooperação</text><text x="54" y="239">Bíblia e conversa</text><text x="54" y="285">Reflexão</text>
+ </g>
+ <g fill="#2567ff"><circle cx="33" cy="141" r="11"/><circle cx="33" cy="187" r="11"/><circle cx="33" cy="233" r="11"/><circle cx="33" cy="279" r="11"/></g>
+ <text x="29" y="352" fill="#63738a" font-family="Arial" font-size="13">500 roteiros completos</text>
+</g>
+<!-- box spine -->
+<g filter="url(#shadow)">
+ <path d="M420 137L453 114L453 629L420 651Z" fill="#071530"/>
+ <path d="M420 137L453 114L748 127L713 149Z" fill="#2c66d6"/>
+ <rect x="420" y="137" width="293" height="514" rx="4" fill="url(#navy)"/>
+ <path d="M420 196L713 150V198L420 249Z" fill="#1557e5" opacity=".75"/>
+ <path d="M420 543L713 457V541L420 624Z" fill="#0a4dcb" opacity=".62"/>
+ <path d="M420 161L704 161M420 607L704 516" stroke="#f6d44d" stroke-width="11" opacity=".92"/>
+ <text x="446" y="315" fill="#f6d44d" font-family="Arial" font-size="81" font-weight="900">500</text>
+ <text x="446" y="362" fill="white" font-family="Arial" font-size="38" font-weight="900">DINÂMICAS</text>
+ <text x="446" y="399" fill="white" font-family="Arial" font-size="26" font-weight="800">PARA CULTO</text>
+ <text x="446" y="431" fill="white" font-family="Arial" font-size="27" font-weight="800">DE JOVENS</text>
+ <rect x="446" y="475" width="238" height="53" rx="9" fill="#f6d44d"/>
+ <text x="462" y="509" fill="#10243e" font-family="Arial" font-size="18" font-weight="900">ABRA · FILTRE · CONDUZA</text>
+ <text x="446" y="580" fill="#c8ddff" font-family="Arial" font-size="16" font-weight="700">20 FORMATOS · 25 TEMAS</text>
+</g>
+<!-- phone foreground -->
+<g filter="url(#shadow)" transform="translate(665 503) rotate(8 81 140)">
+ <rect width="165" height="278" rx="22" fill="#081323"/>
+ <rect x="8" y="11" width="149" height="255" rx="15" fill="#f4f0e7"/>
+ <rect x="8" y="11" width="149" height="41" rx="15" fill="#1749b4"/>
+ <text x="18" y="38" fill="white" font-family="Arial" font-size="11" font-weight="800">DINÂMICAS DE HOJE</text>
+ <text x="19" y="79" fill="#10243e" font-family="Arial" font-size="16" font-weight="800">Nome e gesto</text>
+ <text x="19" y="101" fill="#5b6878" font-family="Arial" font-size="11">8 min · sem material</text>
+ <g fill="white"><rect x="17" y="117" width="131" height="35" rx="7"/><rect x="17" y="161" width="131" height="35" rx="7"/><rect x="17" y="205" width="131" height="35" rx="7"/></g>
+ <g fill="#1749b4" font-family="Arial" font-size="11" font-weight="700"><text x="24" y="139">1. Diga seu nome</text><text x="24" y="183">2. Repita em grupo</text><text x="24" y="227">3. Converse depois</text></g>
+</g>
+</svg>
