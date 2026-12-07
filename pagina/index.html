@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#05060d">
-<title>Dinâmicas de Hoje | 500 dinâmicas para cultos de jovens por R$ 10</title>
-<meta name="description" content="500 dinâmicas prontas para cultos de jovens por R$ 10. O plano Completo de R$ 19,90 inclui três bônus e quatro encontros guiados.">
+<title>Dinâmicas de Hoje | 500 dinâmicas para cultos de jovens por R$ 19,90</title>
+<meta name="description" content="500 dinâmicas prontas para cultos de jovens por R$ 19,90, com três bônus e quatro encontros guiados. Ou comece com 100 dinâmicas por R$ 10.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -191,7 +191,7 @@ section{position:relative;padding:110px 0}
 
 /* Garantia */
 .guarantee-box{max-width:860px;margin:auto;padding:40px;display:flex;align-items:center;gap:36px}
-.seal{flex:0 0 150px;height:150px;border-radius:50%;display:grid;place-items:center;text-align:center;background:conic-gradient(from 0deg,var(--cyan),var(--blue),var(--violet),var(--gold),var(--cyan));padding:5px;animation:spin 14s linear infinite}
+.seal{flex:0 0 150px;width:150px;height:150px;border-radius:50%;display:grid;place-items:center;text-align:center;background:conic-gradient(from 0deg,var(--cyan),var(--blue),var(--violet),var(--gold),var(--cyan));padding:5px;animation:spin 14s linear infinite}
 .seal>div{width:100%;height:100%;border-radius:50%;background:#0b0f22;display:grid;place-content:center;animation:spin 14s linear infinite reverse}
 .seal strong{font-family:"Bricolage Grotesque",sans-serif;font-size:56px;line-height:.9}
 .seal span{font-size:11px;font-weight:800;letter-spacing:.1em;color:var(--muted)}
@@ -223,6 +223,29 @@ section{position:relative;padding:110px 0}
 .dock .d-txt{font-size:12px;line-height:1.25;color:var(--muted)}
 .dock .d-txt b{display:block;color:var(--ink);font-size:15px}
 .dock .pill-cta{padding:14px 18px;font-size:14.5px;white-space:nowrap}
+
+/* Âncora de preço */
+.price-line{display:inline-flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:6px 12px;margin:0 auto 30px;padding:10px 18px;border-radius:999px;font-size:14.5px;color:var(--muted)}
+.price-line s,.was s{color:#ff7a88;text-decoration-thickness:2px}
+.price-line b{color:var(--gold);font-size:18px}
+.save{display:inline-block;padding:3px 10px;border-radius:999px;background:rgba(45,255,143,.15);border:1px solid rgba(45,255,143,.4);color:var(--green);font-size:12.5px;font-weight:800;letter-spacing:.02em}
+.was{color:var(--muted);font-size:14px;margin-bottom:6px}
+.downsell{display:inline-block;margin-top:12px;color:var(--muted);font-size:14px;text-decoration:underline;text-underline-offset:3px}
+.downsell:hover{color:var(--ink)}
+.plan li.no{color:var(--dim)}
+.plan li.no::before{content:"✕";background:rgba(255,122,136,.12);color:#ff7a88}
+
+/* Pop-up de upgrade */
+.upsell{max-width:440px;width:calc(100% - 32px);padding:30px 26px;color:var(--ink);text-align:center;border:1px solid var(--stroke-hi);border-radius:var(--radius);background:linear-gradient(160deg,rgba(34,48,110,.94),rgba(14,16,34,.96));box-shadow:inset 0 1px 0 rgba(255,255,255,.25),0 0 90px -20px rgba(77,139,255,.8)}
+.upsell::backdrop{background:rgba(3,4,10,.72);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.upsell[open]{animation:pop .35s var(--ease)}
+@keyframes pop{from{opacity:0;transform:translateY(20px) scale(.96)}}
+.upsell h3{font-size:28px;margin:14px 0 10px}
+.upsell p{color:var(--muted);font-size:15px;margin-bottom:18px}
+.upsell ul{list-style:none;padding:0;margin:0 0 22px;text-align:left;display:grid;gap:8px;font-size:14.5px}
+.upsell li::before{content:"✓  ";color:var(--green);font-weight:900}
+.upsell .cta{width:100%;border:0;cursor:pointer;font-size:15.5px}
+.upsell .decline{display:block;width:100%;margin-top:14px;background:none;border:0;color:var(--dim);font-size:13.5px;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
 
 /* Revelação no scroll */
 .js .reveal{opacity:0;transform:translateY(34px) scale(.98);filter:blur(6px);transition:opacity .9s var(--ease),transform .9s var(--ease),filter .9s var(--ease);transition-delay:var(--d,0s)}
@@ -274,7 +297,7 @@ section{position:relative;padding:110px 0}
 }
 </style>
 <script>document.documentElement.classList.add('js')</script>
-<script src="config.js?v=20261207b"></script>
+<script src="config.js?v=20261207c"></script>
 <script>
 /* Rastreio: IDs em config.js. Campo vazio nao carrega o script. Purchase vem da plataforma de pagamento (integracao Facebook Ads), nao desta pagina. */
 (function(){var c=window.DH_CONFIG||{};
@@ -290,23 +313,25 @@ carregar('https://cdn.utmify.com.br/scripts/utms/latest.js',function(s){s.setAtt
 
 <header class="nav glass">
   <a class="brand" href="#topo"><span class="brand-dot" aria-hidden="true">✦</span>Dinâmicas de Hoje</a>
-  <a class="pill-cta" href="#planos">Quero por R$ 10</a>
+  <a class="pill-cta" href="#planos">Ver planos</a>
 </header>
 
 <main id="topo">
 <section class="hero"><div class="wrap">
   <div class="eyebrow glass reveal"><span class="live" aria-hidden="true"></span>Para líderes de jovens e células</div>
-  <h1 class="reveal" style="--d:.08s"><span class="grad">500 dinâmicas prontas</span> para cultos de jovens por <span class="price-tag">R$ 10</span></h1>
-  <p class="sub reveal" style="--d:.16s">Abra no celular, escolha o tema e conduza. São 20 formatos de condução aplicados a 25 temas, com roteiros passo a passo para o próximo encontro.</p>
+  <h1 class="reveal" style="--d:.08s">Seu culto de jovens pronto em minutos: <span class="grad">500 dinâmicas</span> por <span class="price-tag">R$ 19,90</span></h1>
+  <p class="sub reveal" style="--d:.16s">Pegue o celular, escolha o tema e conduza. Cada roteiro traz o passo a passo, do quebra-gelo à reflexão final: 20 formatos de condução em 25 temas, prontos para o próximo encontro.</p>
+  <div class="price-line glass reveal" style="--d:.2s"><span>No preço do pacote de 100, as 500 sairiam <s>R$ 50</s></span><span>→ hoje <b>R$ 19,90</b></span><span class="save">ECONOMIZE R$ 30,10</span></div>
   <div class="reveal" style="--d:.24s">
     <a class="cta" href="#planos">QUERO AS 500 DINÂMICAS <span class="arrow" aria-hidden="true">→</span></a>
     <div class="trust"><span>🔒 Pagamento único</span><span>✉️ Acesso por e-mail após a aprovação</span><span>🛡️ Garantia de 7 dias</span></div>
+    <a class="downsell" href="#plano-basico">Prefere começar menor? 100 dinâmicas por R$ 10</a>
   </div>
   <div class="stage reveal" style="--d:.3s">
     <img class="mock" src="img/mockup-referencia.png" alt="Mockup visual da oferta de referência, com caixa, tablet, notebook e celular" width="925" height="802" fetchpriority="high">
     <div class="chip glass c1"><b>500</b>roteiros prontos</div>
     <div class="chip glass c2"><b>25</b>temas</div>
-    <div class="chip glass c3"><b>R$ 0,02</b>por dinâmica</div>
+    <div class="chip glass c3"><b>R$ 0,04</b>por dinâmica</div>
   </div>
   <div class="rating" aria-label="Cinco estrelas e 1.931 avaliações exibidas na oferta original"><span class="stars">★★★★★</span><span>+1.931 avaliações positivas</span><small>Avaliações da oferta de referência.</small></div>
   <p class="note">Imagem ilustrativa. O acervo real reúne 500 roteiros: 20 formatos de condução × 25 temas.</p>
@@ -369,7 +394,7 @@ carregar('https://cdn.utmify.com.br/scripts/utms/latest.js',function(s){s.setAtt
 </section>
 
 <section class="bonus"><div class="wrap">
-  <div class="head reveal"><div class="eyebrow glass">🎁 Só no Plano Completo</div><h2>E não para <span class="grad">por aí...</span></h2><p>Por mais R$ 9,90, o Plano Completo inclui os 500 roteiros, <strong class="gold">3 bônus e 4 encontros guiados</strong>.</p></div>
+  <div class="head reveal"><div class="eyebrow glass">🎁 Só no Plano Completo</div><h2>E não para <span class="grad">por aí...</span></h2><p>No Plano Completo, além das 500 dinâmicas, você leva <strong class="gold">3 bônus e 4 encontros guiados</strong> sem pagar nada a mais.</p></div>
   <div class="bonus-grid">
     <article class="bonus-card glass reveal"><div class="bonus-top"><span>BÔNUS 01</span><span aria-hidden="true">♔</span></div><h3>Planejador Anual do Líder de Jovens</h3><img class="bonus-image" src="img/bonus/bonus-01-referencia.jpeg" alt="Capa visual de referência para o Planejador Anual do Líder de Jovens" loading="lazy"><p>Organize temas, encontros e objetivos ao longo do ano com um calendário de 12 meses, sugestões de atividades e uma ficha imprimível para preparar cada reunião.</p><div class="status">✓ INCLUSO NO PLANO COMPLETO</div><a class="bonus-link" href="#plano-completo">Ver Plano Completo · R$ 19,90 →</a></article>
     <article class="bonus-card glass reveal" style="--d:.1s"><div class="bonus-top"><span>BÔNUS 02</span><span aria-hidden="true">♔</span></div><h3>50 Reflexões e Ilustrações para Cultos de Jovens</h3><img class="bonus-image" src="img/bonus/bonus-02-referencia.jpeg" alt="Capa visual de referência para 50 Reflexões e Ilustrações" loading="lazy"><p>Reflexões curtas e ilustrações para abrir conversas. Cada tema traz uma referência bíblica, pergunta para o grupo e aplicação que pode ser adaptada à mensagem.</p><div class="status">✓ INCLUSO NO PLANO COMPLETO</div><a class="bonus-link" href="#plano-completo">Ver Plano Completo · R$ 19,90 →</a></article>
@@ -378,35 +403,36 @@ carregar('https://cdn.utmify.com.br/scripts/utms/latest.js',function(s){s.setAtt
 </div></section>
 
 <section class="plans" id="planos"><div class="wrap">
-  <div class="head reveal"><h2>Escolha seu <span class="grad">plano</span></h2><p>Os dois planos incluem os 500 roteiros de dinâmicas. Pagamento único, sem mensalidade.</p></div>
+  <div class="head reveal"><h2>Escolha seu <span class="grad">plano</span></h2><p>Pagamento único, sem mensalidade. Comece com 100 ou leve o acervo completo com os bônus.</p></div>
   <div class="plan-grid">
-    <article class="plan glass reveal" id="plano-basico">
-      <h3>Plano Básico</h3>
-      <div class="price"><small>R$</small>10</div>
-      <p class="once">pagamento único</p>
-      <span class="anchor">Só R$ 0,02 por dinâmica</span>
+    <article class="plan featured glass reveal" id="plano-completo">
+      <span class="badge">★ MELHOR CUSTO-BENEFÍCIO</span>
+      <h3>Plano Completo</h3>
+      <p class="was">No preço do pacote de 100: <s>R$ 50</s></p>
+      <div class="price"><small>R$</small><span class="gold">19,90</span></div>
+      <p class="once">pagamento único · 5× mais dinâmicas por + R$ 9,90</p>
+      <span class="anchor">Economize R$ 30,10 e leve 3 bônus</span>
       <ul>
         <li><span><strong>500 roteiros</strong> de dinâmicas para cultos de jovens</span></li>
         <li><span>20 formatos de condução × 25 temas</span></li>
-        <li><span>Acesso ao acervo pelo navegador</span></li>
-      </ul>
-      <a class="btn cta" href="https://pay.wiapy.com/sYQDLSLbOGd" data-checkout="basic">QUERO O BÁSICO · R$ 10</a>
-    </article>
-    <article class="plan featured glass reveal" style="--d:.1s" id="plano-completo">
-      <span class="badge">★ MELHOR CUSTO-BENEFÍCIO</span>
-      <h3>Plano Completo</h3>
-      <div class="price"><small>R$</small><span class="gold">19,90</span></div>
-      <p class="once">pagamento único</p>
-      <span class="anchor">+ R$ 9,90 por 3 bônus e 4 encontros guiados</span>
-      <ul>
-        <li><span><strong>Os mesmos 500 roteiros</strong> do Básico</span></li>
         <li><span>Planejador Anual do Líder de Jovens</span></li>
         <li><span>50 Reflexões e Ilustrações</span></li>
         <li><span>Kit para Datas Especiais</span></li>
         <li><span>4 Encontros Guiados</span></li>
       </ul>
-      <a class="btn cta" data-checkout="complete" role="link" aria-disabled="true" aria-describedby="complete-checkout-note">QUERO O COMPLETO · R$ 19,90</a>
+      <a class="btn cta" data-checkout="complete" role="link" aria-disabled="true" aria-describedby="complete-checkout-note">QUERO AS 500 · R$ 19,90</a>
       <p class="checkout-note" id="complete-checkout-note">Checkout do Completo indisponível no momento.</p>
+    </article>
+    <article class="plan glass reveal" style="--d:.1s" id="plano-basico">
+      <h3>Plano Básico</h3>
+      <div class="price"><small>R$</small>10</div>
+      <p class="once">pagamento único</p>
+      <ul>
+        <li><span><strong>100 roteiros</strong> de dinâmicas para cultos de jovens</span></li>
+        <li><span>Acesso ao acervo pelo navegador</span></li>
+        <li class="no"><span>Sem os 3 bônus e os encontros guiados</span></li>
+      </ul>
+      <a class="btn cta" href="https://pay.wiapy.com/sYQDLSLbOGd" data-checkout="basic">QUERO 100 · R$ 10</a>
     </article>
   </div>
   <p class="plans-terms center">Receba o acesso por e-mail após a aprovação do pagamento. Os dois planos têm garantia de 7 dias.</p>
@@ -422,7 +448,7 @@ carregar('https://cdn.utmify.com.br/scripts/utms/latest.js',function(s){s.setAtt
 <section class="faq"><div class="wrap">
   <div class="head reveal"><h2>Perguntas <span class="grad">frequentes</span></h2></div>
   <div class="faq-wrap">
-    <details class="glass reveal"><summary>Qual é a diferença entre os planos?</summary><p>O Básico custa R$ 10 e inclui os 500 roteiros, com 20 formatos de condução e 25 temas. O Completo custa R$ 19,90 e inclui os mesmos 500 roteiros, o Planejador Anual, 50 Reflexões e Ilustrações, o Kit para Datas Especiais e 4 Encontros Guiados.</p></details>
+    <details class="glass reveal"><summary>Qual é a diferença entre os planos?</summary><p>O Básico custa R$ 10 e inclui 100 roteiros de dinâmicas. O Completo custa R$ 19,90 e inclui os 500 roteiros (20 formatos de condução × 25 temas), o Planejador Anual, 50 Reflexões e Ilustrações, o Kit para Datas Especiais e 4 Encontros Guiados.</p></details>
     <details class="glass reveal"><summary>O material é digital?</summary><p>Sim. O acervo abre no navegador do celular ou computador.</p></details>
     <details class="glass reveal"><summary>As dinâmicas são para qualquer culto de jovens?</summary><p>Os roteiros podem ser adaptados ao tempo, faixa etária e orientação da sua comunidade.</p></details>
     <details class="glass reveal"><summary>Preciso ter experiência como líder?</summary><p>Não. Cada roteiro traz preparo, condução e perguntas para apoiar quem está começando.</p></details>
@@ -437,15 +463,24 @@ carregar('https://cdn.utmify.com.br/scripts/utms/latest.js',function(s){s.setAtt
   <div class="final-box glass reveal">
     <div class="eyebrow glass"><span class="live" aria-hidden="true"></span>Acesso por e-mail após a aprovação</div>
     <h2>Seu próximo culto de jovens <span class="grad">já pode estar pronto</span></h2>
-    <p>500 dinâmicas por R$ 10, pagamento único e 7 dias de garantia.</p>
+    <p>500 dinâmicas e 3 bônus por R$ 19,90, pagamento único e 7 dias de garantia.</p>
     <a class="cta" href="#planos">QUERO AS 500 DINÂMICAS <span class="arrow" aria-hidden="true">→</span></a>
   </div>
 </div></section>
 </main>
 
-<footer class="footer"><div class="wrap">Dinâmicas de Hoje · 500 roteiros completos, produzidos a partir de 20 formatos de dinâmica e 25 temas. As avaliações e os depoimentos exibidos são da oferta de referência. O mockup e as capas também seguem essa referência; o conteúdo entregue é próprio. Usamos o Pixel da Meta e a Utmify para medir visitas e saber de qual anúncio cada pessoa veio. Adapte cada atividade à faixa etária, à acessibilidade, ao espaço e à orientação da sua comunidade.</div></footer>
+<footer class="footer"><div class="wrap">Dinâmicas de Hoje · 500 roteiros completos, produzidos a partir de 20 formatos de dinâmica e 25 temas. O valor de referência de R$ 50 é o preço proporcional de 500 dinâmicas no Plano Básico (R$ 10 a cada 100). As avaliações e os depoimentos exibidos são da oferta de referência. O mockup e as capas também seguem essa referência; o conteúdo entregue é próprio. Usamos o Pixel da Meta e a Utmify para medir visitas e saber de qual anúncio cada pessoa veio. Adapte cada atividade à faixa etária, à acessibilidade, ao espaço e à orientação da sua comunidade.</div></footer>
 
-<div class="dock glass" id="dock" aria-hidden="true"><div class="d-txt"><b>500 dinâmicas · R$ 10</b>Pague 1x · Garantia de 7 dias</div><a class="pill-cta" href="#planos" tabindex="-1">Quero agora →</a></div>
+<div class="dock glass" id="dock" aria-hidden="true"><div class="d-txt"><b>500 dinâmicas · R$ 19,90</b>Pague 1x · Garantia de 7 dias</div><a class="pill-cta" href="#planos" tabindex="-1">Quero agora →</a></div>
+
+<dialog class="upsell" id="upsell" aria-labelledby="upsell-title">
+  <span class="save">OFERTA DE UPGRADE</span>
+  <h3 id="upsell-title">Espere! Leve <span class="grad">5× mais</span> por + R$ 9,90</h3>
+  <p>Em vez de 100, leve as <strong>500 dinâmicas</strong> e todos os bônus por R$ 19,90.</p>
+  <ul><li>500 roteiros, em vez de 100</li><li>Planejador Anual do Líder de Jovens</li><li>50 Reflexões e Ilustrações</li><li>Kit para Datas Especiais + 4 Encontros Guiados</li></ul>
+  <button class="cta" type="button" data-go="complete">SIM, QUERO AS 500 · R$ 19,90</button>
+  <button class="decline" type="button" data-go="basic">Não, quero só as 100 por R$ 10</button>
+</dialog>
 
 <script>
 const photos=[['cena-1.jpeg','Cesta da fé'],['cena-2.jpeg','Quiz bíblico'],['cena-3.jpeg','Não deixe a chama apagar'],['cena-7.jpeg','Duelo dos balões'],['cena-6.jpeg','Edificando em círculo'],['cena-5.jpeg','Fila da fé'],['cena-4.jpeg','Comando ao centro']];
@@ -518,9 +553,36 @@ for(const dir of ['prev','next'])document.getElementById('proof-'+dir).addEventL
     },
   };
 
+  const links = {};
+  const upsell = document.getElementById('upsell');
+
+  const go = (key) => {
+    const offer = offers[key];
+    const link = links[key];
+    const destination = new URL(link && link.href.startsWith(offer.url) ? link.href : offer.url);
+    new URLSearchParams(window.location.search).forEach((value, key) => {
+      if (/^utm_|^(fbclid|gclid|src|sck)$/.test(key) && !destination.searchParams.has(key)) {
+        destination.searchParams.set(key, value);
+      }
+    });
+
+    if (typeof window.fbq === 'function') {
+      window.fbq('track', 'InitiateCheckout', {
+        content_name: offer.name,
+        content_ids: [offer.id],
+        content_type: 'product',
+        value: offer.price,
+        currency: 'BRL',
+      });
+    }
+    window.setTimeout(() => { window.location.href = destination.toString(); }, 150);
+  };
+
   document.querySelectorAll('[data-checkout]').forEach((link) => {
-    const offer = offers[link.dataset.checkout];
+    const key = link.dataset.checkout;
+    const offer = offers[key];
     if (!offer?.url) return;
+    links[key] = link;
 
     if (link.hasAttribute('aria-disabled')) {
       link.href = offer.url;
@@ -533,25 +595,15 @@ for(const dir of ['prev','next'])document.getElementById('proof-'+dir).addEventL
 
     link.addEventListener('click', (event) => {
       event.preventDefault();
-      const destination = new URL(link.href.startsWith(offer.url) ? link.href : offer.url);
-      new URLSearchParams(window.location.search).forEach((value, key) => {
-        if (/^utm_|^(fbclid|gclid|src|sck)$/.test(key) && !destination.searchParams.has(key)) {
-          destination.searchParams.set(key, value);
-        }
-      });
-
-      if (typeof window.fbq === 'function') {
-        window.fbq('track', 'InitiateCheckout', {
-          content_name: offer.name,
-          content_ids: [offer.id],
-          content_type: 'product',
-          value: offer.price,
-          currency: 'BRL',
-        });
-      }
-      window.setTimeout(() => { window.location.href = destination.toString(); }, 150);
+      // Upgrade: quem escolhe o Básico vê a oferta do Completo antes do checkout.
+      if (key === 'basic' && offers.complete.url && upsell?.showModal) { upsell.showModal(); return; }
+      go(key);
     });
   });
+
+  upsell.querySelectorAll('[data-go]').forEach((button) => button.addEventListener('click', () => go(button.dataset.go)));
+  // Com o Completo à venda, o Básico vira botão secundário para destacar a oferta maior.
+  if (offers.complete.url) links.basic?.classList.remove('cta');
 })();
 </script>
 </body></html>
