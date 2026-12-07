@@ -1,0 +1,45 @@
+/* Dinâmicas de Hoje — oferta e layout responsivo. */
+.hero h1 .offer-price { white-space: nowrap; }
+.offer-terms { margin: 12px auto 28px; max-width: 460px; color: var(--muted); font-size: 14px; line-height: 1.5; }
+.plans-terms { margin: 20px auto 0; max-width: 560px; color: #e8efff; font-size: 14px; line-height: 1.5; }
+.plan .button[aria-disabled="true"] { background: #e6edf7; border-color: #c3cfdf; color: #33455e; cursor: not-allowed; }
+.checkout-note { margin: 8px 0 0; color: #485972; text-align: center; font-size: 13px; line-height: 1.4; }
+#plano-completo { scroll-margin-top: 56px; }
+
+@media (max-width: 720px) {
+  .topbar { height: auto; min-height: 40px; display: flex; align-items: center; justify-content: center; line-height: 1.25; }
+  .cta { min-width: 0; width: min(100%, 360px); max-width: 100%; min-height: 52px; padding: 16px; display: inline-flex; align-items: center; justify-content: center; }
+  .category { min-height: 0; }
+  .category h3 { font-size: 15px; }
+  .category p { font-size: 13px; line-height: 1.45; }
+  .proof-row { padding-inline: 16px; align-items: flex-start; }
+  .proof-card, .proof-video { flex: 0 0 min(82vw, 350px); max-width: calc(100vw - 40px); }
+  .proof-controls { position: static; justify-content: center; gap: 16px; margin-top: 14px; padding: 0; }
+  .proof-controls button { width: 48px; height: 48px; margin: 0; }
+  .bonus-link { min-height: 44px; display: inline-flex; align-items: center; }
+  .plan .button { min-height: 48px; display: flex; align-items: center; justify-content: center; }
+  #planos, #dinamicas { scroll-margin-top: 52px; }
+}
+
+@media (max-width: 400px) {
+  .topbar { font-size: 11px; letter-spacing: .035em; }
+  .wrap { width: calc(100% - 28px); }
+  .hero { padding-top: 46px; }
+  .hero h1 { font-size: clamp(32px, 9.5vw, 38px); }
+  .category-grid { grid-template-columns: 1fr; gap: 10px; }
+  .category { display: grid; grid-template-columns: 44px minmax(0, 1fr); column-gap: 12px; text-align: left; padding: 14px; }
+  .category .ico { grid-row: span 2; margin: 0; align-self: start; }
+  .category h3 { margin: 0 0 2px; }
+  .category p { font-size: 12px; }
+  .proof-card, .proof-video { flex-basis: calc(100vw - 48px); max-width: calc(100vw - 48px); }
+  .badge { max-width: calc(100% - 24px); white-space: normal; text-align: center; }
+  .plan { padding: 22px; }
+  .plan.featured { padding: 19px; }
+}
+
+@media (max-width: 320px) {
+  .topbar { font-size: 10px; }
+  .proof-card, .proof-video { flex-basis: calc(100vw - 32px); max-width: calc(100vw - 32px); }
+  .price { font-size: 34px; }
+  .guarantee h2 { font-size: 26px; }
+}
